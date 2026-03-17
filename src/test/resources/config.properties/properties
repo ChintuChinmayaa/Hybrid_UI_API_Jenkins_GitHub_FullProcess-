@@ -1,0 +1,4 @@
+baseURL=https://demo.opencart.com/
+apiURL=https://jsonplaceholder.typicode.com
+browser=chrome
+password=Test@123
